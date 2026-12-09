@@ -8,9 +8,9 @@ from ultralytics import YOLO
 MODEL_PATH = "models/best.onnx"
 MAX_MB = 20
 CLASS_LABELS = {                      # model class id -> name shown in the app (order taken from best.onnx)
-    0: "Fracture",
+    0: "Bone anomaly",
     1: "Bone lesion",
-    2: "Bone anomaly",
+    2: "Fracture",
     3: "Metal",
     4: "Periosteal reaction",
     5: "Pronator sign",
