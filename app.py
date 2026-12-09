@@ -68,7 +68,7 @@ st.markdown("""
 
 st.title("🦴 FractureVision")
 st.markdown('<p class="fv-subtitle">AI-assisted bone fracture detection and localization '
-            'in pediatric wrist X-rays</p>', unsafe_allow_html=True)
+            'in pediatric wrist X-rays using YOLOv8n </p>', unsafe_allow_html=True)
 
 
 @st.cache_resource
